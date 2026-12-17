@@ -1,65 +1,42 @@
-# Frontend Mentor - Recipe finder website solution
+# Recipe Finder
 
-This is a solution to the [Recipe finder website challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/recipe-finder-website--Ui-TZTPxN). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
+Find healthy recipes based on the ingredients you have and
+the time you have available.
 
-## Table of contents
+[Live demo](https://krealf.github.io/recipe-finder-website/) ·
+[Frontend Mentor challenge](https://www.frontendmentor.io/challenges/recipe-finder-website--Ui-TZTPxN)
 
-- [Overview](#overview)
-    - [The challenge](#the-challenge)
-    - [Screenshot](#screenshot)
-    - [Links](#links)
-- [My process](#my-process)
-    - [Built with](#built-with)
-    - [Continued development](#continued-development)
-- [Author](#author)
-- [Acknowledgments](#acknowledgments)
+## Preview
 
-## Overview
+![Recipe Finder homepage](https://github.com/user-attachments/assets/4b461959-4296-4f3c-93da-f6f08764e1d5)
 
-### The challenge
+## Features
 
-Users should be able to:
+- Search recipes by name or ingredient
+- Filter by preparation and cooking time
+- Explore individual recipe pages
+- Responsive layouts for mobile and desktop
 
-- View the home, about, recipes index, and recipe detail pages
-- Search for recipes by name or ingredient
-- Filter recipes by max prep or cook time
-- View the optimal layout for the interface depending on their device's screen size
-- See hover and focus states for all interactive elements on the page
+## Built with
 
-### Screenshot
-
-<img alt="FireShot Capture 001 - Recipe Finder -  krealf github io" src="https://github.com/user-attachments/assets/4b461959-4296-4f3c-93da-f6f08764e1d5" />
-
-<img alt="FireShot Capture 002 - Recipe Finder -  localhost" src="https://github.com/user-attachments/assets/358a6f3d-bc58-45c7-8557-bdce6cdfc8d0" />
-
-<img alt="FireShot Capture 003 - Recipe Finder -  krealf github io" src="https://github.com/user-attachments/assets/c37958b0-2503-434e-a39a-dcbf97541e75" />
-
-<img alt="FireShot Capture 004 - Recipe Finder -  krealf github io" src="https://github.com/user-attachments/assets/7a4fc317-bc12-4866-bb0c-ddd0443e5f9f" />
-
-### Links
-
-- Solution URL: [Frontend Mentor](https://www.frontendmentor.io/solutions/a-recipe-search-website-built-with-react-redux-and-react-router-Ldgyd069bV)
-- Live Site URL: [GitHub Pages](https://krealf.github.io/recipe-finder-website)
-
-## My process
-
-### Built with
-
-- Semantic HTML5 markup
+- React
+- Redux
+- Semantic HTML
+- CSS Grid and Flexbox
 - CSS custom properties
-- Flexbox
-- CSS Grid
-- Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
 
-### Continued development
+## What I learned
 
-Next time, I would change the architecture of the entire project, move Redux inside the component so that the data is managed at the component level, and make the “More recipes” section dynamic rather than static.
+This project helped me practice building reusable React
+components, combining multiple filters and adapting layouts
+to different screen sizes.
 
-## Author
+## Future improvements
 
-- Frontend Mentor - [@krealf](https://www.frontendmentor.io/profile/Krealf)
+- Generate related recipe suggestions dynamically
+- Simplify state management for local interactions
+- Improve component organization
 
-## Acknowledgments
+## Credits
 
-I'm proud of having implemented responsive dropdown menus, a search bar, and the ability to include settings in the URL.
+Design provided by [Frontend Mentor](https://www.frontendmentor.io/).
